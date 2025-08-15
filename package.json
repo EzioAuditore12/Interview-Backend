@@ -1,5 +1,5 @@
 {
-  "name": "talentify-backend",
+  "name": "express-starter-kit",
   "version": "1.0.0",
   "description": "",
   "type": "module",
@@ -17,7 +17,8 @@
     "db:up": "pnpm exec drizzle-kit up --config=./src/configs/drizzle.config.ts",
     "db:studio": "pnpm exec drizzle-kit studio --config=./src/configs/drizzle.config.ts",
     "lint": "pnpm exec biome lint src",
-    "lint:fix": "pnpm exec biome check src --write"
+    "lint:fix": "pnpm exec biome check src --write",
+    "prepare": "husky"
   },
   "keywords": [],
   "author": "",
